@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LIC Policy Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 50%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            background-color: #003399;
+            color: white;
+            padding: 12px;
+            border: none;
+            margin-top: 20px;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+        nav 
+        {
+        display:flex;
+        justify-content:right;
+        list-style:none;
+        background-color: #f02bae;
+        color: white;
+        padding: 10px;
+         font-size: 20px;
+        }
+        .reg_home a
+        {
+            float:right;
+            padding:10px;
+            text-decoration:none;
+        }
+    </style>
+</head>
+
+<body>
+ 
+ <div class="reg_home"> 
+<a href="./">🏠Home</a>
+ </div>
+</div>
+<h1><center>LIC POLICY REGISTRATION FORM</center></h1>
+<div class="container">
+
+    <h2>Customer Details</h2>
+
+    <form action="/register" method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="name"
+               placeholder="Enter your full name" required>
+
+        <label>Date of Birth</label>
+        <input type="date" name="dob" required>
+
+        <label>Gender</label>
+        <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" name="mobile"
+               pattern="[0-9]{10}"
+               placeholder="Enter 10-digit mobile number"
+               required>
+
+        <label>Address</label>
+        <textarea name="address"
+                  placeholder="Enter your address"
+                  rows="4" required></textarea>
+
+        <label>Occupation</label>
+        <input type="text" name="occupation"
+               placeholder="Enter your occupation">
+
+        <label>Annual Income</label>
+        <input type="number" name="income"
+               placeholder="Enter your annual income">
+
+        <hr>
+
+        <h2>Policy Details</h2>
+
+        <label>Select Policy</label>
+        <select name="policy" required>
+            <option value="">Choose LIC Policy</option>
+            <option>LIC Jeevan Anand</option>
+            <option>LIC New Endowment Plan</option>
+            <option>LIC Jeevan Lakshya</option>
+            <option>LIC Jeevan Umang</option>
+            <option>LIC Term Insurance</option>
+        </select>
+
+        <label>Sum Assured (₹)</label>
+        <input type="number" name="sum_assured"
+               placeholder="Enter required sum assured">
+
+        <label>Preferred Premium Payment Mode</label>
+        <select name="payment_mode">
+            <option>Monthly</option>
+            <option>Quarterly</option>
+            <option>Half-Yearly</option>
+            <option>Yearly</option>
+        </select>
+
+        <label>Additional Requirements</label>
+        <textarea name="message"
+                  placeholder="Enter your requirements"
+                  rows="3"></textarea>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

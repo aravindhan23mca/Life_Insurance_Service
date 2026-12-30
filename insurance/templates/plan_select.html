@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<head>
+    <title>Insurance Agency</title>
+    <style>
+        body{
+                background-color:bisque;
+            }
+        #container
+            {
+                width: 70%;
+                margin: 0px auto;
+            }
+            #header ul
+            {
+                float:right;
+                margin-top:25px;
+
+            }
+            #header ul li
+            {
+                display:inline;
+                margin-right:20px;
+            }
+
+            #header ul li a
+            {
+                color:blue;
+                text-decoration: none;
+                font-size: 18px;
+            }
+            #header
+{
+    height:100px;
+    background-color: white;
+}
+#header img
+{
+    height : 95px;
+}
+#content1
+{
+    background-color: white;
+    text-align: center;
+    
+}
+.container1{
+            width: 100%;
+            margin: 40px auto;
+        }
+
+        .plan{
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .plan h3{
+            color: #0d6efd;
+        }
+
+        button{
+            background: #198754;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #146c43;
+        }
+        #content8
+          {
+             width: 100%;
+            height:60px;
+            background-color: rgb(163, 108, 12);
+            float: left;
+            margin-top: 35px;
+    
+}
+#content8 h1 {
+    text-align: center;
+}
+
+    </style>
+    
+</head>
+<body>
+    <div id="container">
+        <div id="header">
+            <img src="{{ url_for('static', filename='lic_logo.png') }}">
+             <ul>
+                  <li><a href="./">🏠Home</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="admin.html">Admin</a></li>
+                  
+              </ul>
+        </div>
+        <div id="content1">
+            <h3>Select a plan to view the PDF</h3>
+            <a href="{{ url_for('register') }}">
+        👋 Hi! Which Plan You Want? 👉 Register Here!!!
+            </a>
+        </div>
+        <div class="container1">
+
+    <div class="plan">
+        <p>LIC’s NEW MONEY BACK PLAN - 25 YEARS</p>
+
+        <button onclick="window.open('{{ url_for('static', filename='LIC_Money_Back_25.pdf') }}')">
+            View Plan
+        </button>
+    
+    </div>
+
+    <div class="plan">
+        <p>LIC’s NEW MONEY BACK PLAN - 20 YEARS</p>
+
+        <button onclick="window.open('{{ url_for('static', filename='LIC_Money_Back_20.pdf') }}')">
+            View Plan
+        </button>
+    </div>
+
+    <div class="plan">
+        
+        <p>LIC’s JEEVAN LABH PLAN</p>
+
+        <button onclick="window.open('{{ url_for('static', filename='LIC_Jeevan_labh.pdf') }}')">
+            View Plan
+        </button>
+    </div>
+
+    <div class="plan"> 
+        
+        <p>LIC JEEVAN TARUN PLAN</p>
+
+        <button onclick="window.open('{{ url_for('static', filename='LIC_Jeevan_Tarun.pdf') }}')">
+            View Plan
+        </button>
+    </div>
+
+    <div class="plan">
+        
+        <p>LIC NEW JEEVAN ANAND PLAN</p>
+
+        <button onclick="window.open('{{ url_for('static', filename='LIC_New_Jeevan_Anand.pdf') }}')">
+            View Plan
+        </button>
+    </div>
+
+
+    </div>   
+   <div id="content8">
+    <h1>© 2026 Life Insurance Agency Portal.<h1>
+</div>
+</body>
+</html>

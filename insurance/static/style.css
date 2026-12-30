@@ -1,0 +1,174 @@
+body{
+    background-color: bisque;
+}
+
+
+
+#container
+{
+  background-color: bisque;
+  width: 70%;
+  margin: 0px auto;
+}
+
+#header
+{
+    height:100px;
+    background-color:bisque;
+}
+#header img
+{
+    height : 95px;
+    border-radius: 10px;
+    width: 100px;
+    height: 100px;
+    margin-top: 35px;
+}
+#content1
+{
+    background-color:bisque;
+    text-align: center;
+    
+}
+#content1 h3
+{
+    font-size: 35px;
+    color: brown;
+}
+#content2
+{
+    background-color:bisque;
+    text-align: center;
+    margin-top: 35px;
+    padding-bottom: 25px;
+    
+}
+
+#header ul
+{
+    float:right;
+    margin-top:25px;
+
+}
+#header ul li
+{
+    display:inline;
+    margin-right:20px;
+}
+
+#header ul li a
+{
+    color:blue;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+#banner {
+    width: 100%;
+    height: 800%;
+    background-color:bisque;
+
+}
+
+#banner marquee img {
+    width: 450px;
+    height: 350px;
+    margin-top: 35px;
+    border-radius: 10px;
+    
+}
+#content3
+{
+    width: 30%;
+    height:150px;
+    background-color: orange;
+    float: left;
+    margin-right: 5%;
+}
+#content4
+{
+    width: 30%;
+    height:150px;
+    background-color: rgb(64, 75, 233);
+    float: left;
+}
+.para1
+{
+   color:white;
+    margin-left: 10px;
+    font-size: 20px; 
+}
+.para2
+{
+   color:white;
+    margin-left: 10px;
+    font-size: 20px; 
+}
+.para3
+{
+   color:white;
+    margin-left: 10px;
+    font-size: 20px; 
+}
+.para4
+{
+    margin-left:10px;
+    font-size:20px;
+}
+
+#content5
+{
+    width: 30%;
+    height:150px;
+    background-color: greenyellow;
+    float: right;
+    margin-left: 5%;
+}
+.heading h3 p
+{
+    color:bisque;
+    margin-left: 10px;
+    font-size: 30px;
+}
+.heading1 p
+{
+    margin-right:20px;
+}
+#content6
+{
+    width: 100%;
+    height:350px;
+    background-color: rgb(110, 182, 230);
+    float: left;
+    margin-top: 35px;
+    
+}
+
+#content1
+{
+    width: 100%;
+    height:40px;
+    background-color: bisque;
+    float: left;
+    margin-top: 35px;
+    
+}
+#content1 h3{
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+#content6 h3{
+    text-align:center;
+    font-size:25px;
+    margin-bottom:36px;
+}
+#content1 h7{
+    text-align: center;
+}
+#content7
+{
+    background-color: bisque;
+    text-align: center;
+    
+}

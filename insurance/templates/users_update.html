@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>List of customer Details</title>
+    <style>
+        .user_home a
+        {
+            float:right;
+            margin-top:25px;
+            display:inline;
+            text-decoration:none;
+            padding-bottom : 25px;
+        }
+    </style>
+</head>
+<body>
+<h2 align="center">Customer Registration Details</h2>
+<div class="user_home">
+<a href="/">Home</a>
+</div>
+<table border="1" cellpadding="10" align="center">
+    <tr>
+        <th>id</th>
+        <th>name</th>
+        <th>dob</th>
+        <th>gender</th>
+        <th>email</th>
+        <th>mobile</th>
+        <th>address</th>
+        <th>occupation</th>
+        <th>income</th>
+        <th>policy</th>
+        <th>sum_assured</th>
+        <th>payment_mode</th>
+        <th>message</th>
+        <th>action</th>
+    </tr>
+
+    {%for row in data%}
+
+    <tr>
+        <td>{{row[0]}}</td>
+        <td>{{row[1]}}</td>
+        <td>{{row[2]}}</td>
+        <td>{{row[3]}}</td>
+        <td>{{row[4]}}</td>
+        <td>{{row[5]}}</td>
+        <td>{{row[6]}}</td>
+        <td>{{row[7]}}</td>
+        <td>{{row[8]}}</td>
+        <td>{{row[9]}}</td>
+        <td>{{row[10]}}</td>
+        <td>{{row[11]}}</td>
+        <td>{{row[12]}}</td>
+        <td>
+             <a href="{{ url_for('delete', id=row[0]) }}"
+               onclick="return confirm('Are you sure you want to delete this customer?')">
+                Delete
+            </a>
+        </td>
+    </tr>
+    {%endfor%}
+    <br>
+</body>
+</html>
